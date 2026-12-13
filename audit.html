@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Summary, ranked recommendations, and test method for our UI, UX, SEO, and performance audit of amesautorentals.com.">
+<title>Website audit | Ames Auto Rentals campaign portfolio</title>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-text">Ames Auto Rentals<small>MKT 3620 campaign portfolio</small></span></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+<nav aria-label="Main"><ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="audit.html" aria-current="page">Website audit</a></li><li><a href="ads.html">Display ads</a></li><li><a href="campaign-landing.html">Landing page</a></li><li><a href="email.html">Email marketing</a></li></ul></nav>
+</div>
+</header>
+<section class="page-head on-dark"><div class="wrap">
+<h1>Website audit: amesautorentals.com</h1>
+<p class="lede">A UI, UX, on-site SEO, and performance audit of the live site, with five fixes ranked by impact against effort. Tests were run October 15 to 17, 2026.</p>
+<nav aria-label="Audit sections"><ul class="subnav"><li><a href="audit.html" aria-current="page">Overview</a></li><li><a href="audit-ui-ux.html">UI and UX</a></li><li><a href="audit-seo.html">SEO</a></li><li><a href="audit-performance.html">Performance</a></li></ul></nav>
+</div></section>
+<main id="main">
+<section class="section" aria-labelledby="sum-h">
+<div class="wrap split">
+<div class="sticky"><h2 id="sum-h">Summary for the business owner</h2></div>
+<div class="prose">
+<p>Your website is secure (HTTPS was valid on every page we audited), loads quickly on desktop (median Largest Contentful Paint of 0.8 to 0.9 seconds), and already ranks first or second in Google for four of our five target searches.</p>
+<p>The weaknesses are in how well the site guides visitors to a rental. The request form sits below long policy text, the main “RENT A CAR” action is a small navigation item, prices live on a separate page, vehicle photos carry no labels or descriptive alt text, and page titles and headings do not say what the business rents. On a simulated phone, the Homepage (4.8 s) and Contact page (4.7 s) load slower than Google’s 4.0 s “poor” threshold.</p>
+<p>Our five recommendations are mostly low-effort edits to pages you already have.</p>
+</div>
+</div>
+</section>
+
+<section class="section white" aria-labelledby="pages-h">
+<div class="wrap">
+<h2 id="pages-h">The four pages we audited</h2>
+<p class="prose">We used the same four pages in every part of the audit. All visits were made in an Incognito window, and we did not log in, submit forms, or contact the business.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="The four pages audited"><table><caption>The four pages audited</caption><thead><tr><th scope="col">Order</th><th scope="col">Page</th><th scope="col">Page type</th><th scope="col">Full URL</th></tr></thead><tbody><tr><td>1</td><td>Homepage</td><td>Homepage</td><td><a href="https://www.amesautorentals.com/" rel="noopener">https://www.amesautorentals.com/</a></td></tr><tr><td>2</td><td>Rent a Car</td><td>Primary conversion page (online booking request form)</td><td><a href="https://www.amesautorentals.com/rent" rel="noopener">https://www.amesautorentals.com/rent</a></td></tr><tr><td>3</td><td>Fleet Vehicles</td><td>Category / listing page</td><td><a href="https://www.amesautorentals.com/rental-vehicles" rel="noopener">https://www.amesautorentals.com/rental-vehicles</a></td></tr><tr><td>4</td><td>Contact</td><td>Trust page (contact details and message form)</td><td><a href="https://www.amesautorentals.com/contact" rel="noopener">https://www.amesautorentals.com/contact</a></td></tr></tbody></table></div>
+<div class="note"><h3>A missing page type</h3><p>The site has no detail page for a single rental vehicle. A <span class="verbatim">site:amesautorentals.com</span> search shows individual vehicle pages only for cars for sale (a 2010 Subaru Impreza and a 2013 Lincoln MKS). The Fleet Vehicles page acts as the listing page, and no rental vehicle has its own page with a price, specifications, or a request button.</p></div>
+</div>
+</section>
+
+<section class="section" id="recommendations" aria-labelledby="rec-h">
+<div class="wrap">
+<h2 id="rec-h">Five recommendations, ranked</h2>
+<p class="prose">Ranked by impact against implementation effort. Each names the page and element and the business outcome we expect.</p>
+<ol class="recs"><li><h3>Rewrite each page’s H1 and title tag around its mapped keyword.</h3><p><strong>Where:</strong> Homepage H1 “Welcome” (use “Ames Car Rental”); titles “FLEET VEHICLES | amesautorentals” and “CONTACT | amesautorentals”; no H1 on Fleet Vehicles or Contact.</p><p><strong>Expected outcome:</strong> Rankings stop depending on the domain name and business profile alone, so more local searchers reach the right page instead of national chains.</p><p class="meta">Impact: High. Effort: Low.</p></li><li><h3>Move the request path up.</h3><p><strong>Where:</strong> Add a “Request a Rental” button to the Homepage hero (replacing “Read More”) and to the top of Rent a Car, and shorten the policy blocks above the “ONLINE BOOKING REQUEST” form.</p><p><strong>Expected outcome:</strong> Fewer steps to a request. Task 1 averaged 55 seconds and 9 clicks, and testers noted “a lot of scrolling.” More visitors complete the form.</p><p class="meta">Impact: High. Effort: Low.</p></li><li><h3>Resize and compress images for phones.</h3><p><strong>Where:</strong> Homepage IMG_5204_edited.png; the two Contact images; the Fleet Vehicles PNGs (279 requests, 6.3 MB).</p><p><strong>Expected outcome:</strong> Bring mobile LCP (4.8 s on the Homepage, 4.7 s on Contact) toward the 2.5 s “good” level so fewer phone visitors leave before the page appears.</p><p class="meta">Impact: High. Effort: Low to medium.</p></li><li><h3>Add descriptive alt text and a visible label to every vehicle image.</h3><p><strong>Where:</strong> Fleet Vehicles galleries, where the only alt text is “Facebook Social Icon” and the “COMPACT” photos overlap with no labels.</p><p><strong>Expected outcome:</strong> Visitors identify cars faster (a Task 1 problem), and search engines get vehicle-specific text.</p><p class="meta">Impact: Medium. Effort: Low.</p></li><li><h3>Show rates where visitors look for them, and say which vehicle types are not offered.</h3><p><strong>Where:</strong> Fleet Vehicles category headings. The Minivan rate ($89.60 for 24 hrs) is found only on the Pricing page, and there is no pickup truck category.</p><p><strong>Expected outcome:</strong> Fewer hunts for price and no wasted attempts (one tester spent 70 seconds on a pickup truck request that cannot be completed). More confident requests.</p><p class="meta">Impact: Medium to high. Effort: Low to medium.</p></li></ol>
+</div>
+</section>
+
+<section class="section white" aria-labelledby="explore-h">
+<div class="wrap">
+<h2 id="explore-h">Read the evidence</h2>
+<div class="facts">
+<div class="fact"><h3><a href="audit-ui-ux.html">UI and UX</a></h3><p>Twelve interface findings, the above-the-fold test, three visitor tasks tried by each member, and the funnel.</p></div>
+<div class="fact"><h3><a href="audit-seo.html">On-site SEO</a></h3><p>Twelve candidate keywords, five targets with Google rankings, verbatim titles and headings, and site size.</p></div>
+<div class="fact"><h3><a href="audit-performance.html">Performance</a></h3><p>Median Lighthouse scores for mobile and desktop, network weight, console, HTTPS, and mobile reflow.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="how-h">
+<div class="wrap">
+<h2 id="how-h">How we tested</h2>
+<div class="prose">
+<p>Every measurement was taken in Chrome in an Incognito window. We ran Lighthouse in Navigation mode with all four categories, three Mobile runs and three Desktop runs per page, and report the median. DevTools Network, Console, HTTPS, and mobile-emulation checks were captured on October 17. We did not use automated SEO grader or website checker sites.</p>
+<p><strong>Limits you should know about.</strong> The Lighthouse runs were made on a desktop computer rather than a plugged-in laptop, so absolute scores may differ on other hardware. Chrome’s local readout showed 0 ms for Interaction to Next Paint on all four pages, which is not field data and does not prove there is no delay. Lighthouse savings estimates are estimates, not guaranteed gains.</p>
+<p>Each finding cites the lecture it draws on, and each screenshot carries the initials of the member who captured it: ZS (Zach Schwering), AH (Andrew Haugen), LS (Luv Saini), KT (Kaden Tomkins), and GB (Gus Burns).</p>
+</div>
+</div>
+</section>
+
+<section class="section white" aria-labelledby="dl-h">
+<div class="wrap">
+<h2 id="dl-h">Download the original deliverables</h2>
+<div class="facts">
+<div class="fact"><h3><a href="assets/downloads/Ames_Auto_Audit_Report.pdf">Audit report (PDF)</a></h3><p>The two-page report for the business owner.</p></div>
+<div class="fact"><h3><a href="assets/downloads/Ames_Auto_Evidence_Workbook.xlsx">Evidence workbook (Excel)</a></h3><p>Every data table, one tab per audit area.</p></div>
+<div class="fact"><h3><a href="assets/downloads/Ames_Auto_Screenshot_Appendix.pdf">Screenshot appendix (PDF)</a></h3><p>All annotated screenshots with captions.</p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div>
+<p><strong>Ames Auto Rentals campaign portfolio</strong></p>
+<p>Group project for MKT 3620 at Iowa State University. This is a student portfolio and is not the official website of Ames Auto Rentals. Business details come from amesautorentals.com, so check there for current rates and policies.</p>
+</div>
+<nav aria-label="Footer">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="audit.html">Website audit</a></li>
+<li><a href="audit-ui-ux.html">UI and UX audit</a></li>
+<li><a href="audit-seo.html">SEO audit</a></li>
+<li><a href="audit-performance.html">Performance audit</a></li>
+<li><a href="ads.html">Display ads</a></li>
+<li><a href="campaign-landing.html">Landing page</a></li>
+<li><a href="email.html">Email marketing</a></li>
+<li><a href="revisions.html">Revision log</a></li>
+</ul>
+</nav>
+</div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+/* Display ad creative and the Display Ads page layout */
+.ad-fit{max-width:100%}
+.ad-fit:not(.is-scaled){overflow-x:auto}
+.ad{position:relative;display:flex;overflow:hidden;flex-shrink:0;background:#17232b;color:#fff;text-decoration:none;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;box-shadow:0 4px 14px rgba(23,35,43,.18);line-height:1.5}
+.ad:hover{color:#fff}
+.ad:focus-visible{outline:3px solid #1d6283;outline-offset:3px}
+.ad-brand{background:#ff7a45;color:#17232b;font-weight:800;letter-spacing:.5px;line-height:1.05}
+.ad-brand small{display:block;font-size:10px;font-weight:700;letter-spacing:1px;margin-top:4px}
+.ad h4{font-family:inherit;font-weight:800;color:#fff;font-stretch:100%}
+.ad-btn{display:inline-block;background:#c2410c;color:#fff;font-weight:800;border-radius:4px;text-align:center;white-space:nowrap}
+.ad-url{color:#d6e2e8}
+.ad ul{list-style:none;margin:0;padding:0}
+.ad li{display:flex;gap:7px;align-items:flex-start;line-height:1.25}
+.ad li::before{content:"";display:block;flex:0 0 6px;width:6px;height:6px;margin-top:4px;border-radius:50%;background:#ff7a45}
+.ad svg.car{display:block;height:auto;flex-shrink:0}
+
+/* 728 x 90 leaderboard */
+.ad-lb{width:728px;height:90px;display:grid;grid-template-columns:156px minmax(0,1fr) 164px}
+.ad-lb .ad-brand{display:flex;flex-direction:column;justify-content:center;padding:0 13px;font-size:18px}
+.ad-lb .ad-brand small{font-size:9px}
+.ad-lb .mid{display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0;padding:0 13px}
+.ad-lb h4{margin:0;font-size:20px;line-height:1.08}
+.ad-lb ul{display:flex;flex-wrap:wrap;gap:3px 10px;font-size:11px;color:#d6e2e8}
+.ad-lb li{white-space:nowrap;align-items:center;gap:4px}
+.ad-lb li::before{margin-top:0;width:5px;height:5px;flex-basis:5px}
+.ad-lb .side{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0 10px 0 0}
+.ad-lb .ad-btn{font-size:12px;padding:10px 11px}
+.ad-lb .ad-url{font-size:10px}
+
+/* 300 x 250 medium rectangle */
+.ad-mr{width:300px;height:250px;flex-direction:column}
+.ad-mr .ad-brand{height:34px;flex-shrink:0;display:flex;justify-content:space-between;align-items:center;padding:0 13px;font-size:15px}
+.ad-mr .ad-brand small{margin:0;font-size:9px}
+.ad-mr .body{display:flex;flex:1;flex-direction:column;justify-content:space-between;padding:10px 12px 12px;min-height:0}
+.ad-mr h4{margin:0;font-size:24px;line-height:1.05}
+.ad-mr .mid{display:flex;justify-content:space-between;align-items:center;gap:7px}
+.ad-mr ul{width:145px;flex-shrink:0;font-size:11px;color:#d6e2e8}
+.ad-mr li{margin-bottom:6px}
+.ad-mr li:last-child{margin-bottom:0}
+.ad-mr svg.car{width:112px}
+.ad-mr .foot{display:flex;justify-content:space-between;align-items:center;gap:5px}
+.ad-mr .ad-btn{font-size:12px;padding:10px 12px}
+.ad-mr .ad-url{font-size:10px}
+
+/* 160 x 600 skyscraper */
+.ad-sk{width:160px;height:600px;flex-direction:column}
+.ad-sk .ad-brand{flex-shrink:0;padding:14px 12px 12px;text-align:center;font-size:20px}
+.ad-sk .body{display:flex;flex:1;min-height:0;flex-direction:column;justify-content:space-between;padding:17px 12px 14px}
+.ad-sk h4{margin:0;font-size:28px;line-height:1.04}
+.ad-sk svg.car{width:126px;margin:0 auto}
+.ad-sk ul{font-size:12px;color:#d6e2e8}
+.ad-sk li{margin-bottom:8px;gap:5px}
+.ad-sk li:last-child{margin-bottom:0}
+.ad-sk .foot{display:flex;flex-direction:column;gap:8px}
+.ad-sk .ad-btn{font-size:12px;padding:12px 4px}
+.ad-sk .ad-url{font-size:10px;text-align:center}
+
+/* 300 x 600 half page */
+.ad-hp{width:300px;height:600px;flex-direction:column}
+.ad-hp .ad-brand{flex-shrink:0;padding:17px 22px;display:flex;justify-content:space-between;align-items:center;font-size:25px}
+.ad-hp .ad-brand small{margin:0;text-align:right}
+.ad-hp .body{display:flex;flex:1;flex-direction:column;justify-content:space-between;min-height:0;padding:22px 21px 20px}
+.ad-hp h4{margin:0;font-size:42px;line-height:1.04}
+.ad-hp .cars{display:flex;align-items:flex-end;justify-content:space-between;gap:4px}
+.ad-hp .cars svg:first-child{width:130px}
+.ad-hp .cars svg:last-child{width:110px}
+.ad-hp ul{font-size:14px;color:#d6e2e8}
+.ad-hp li{margin-bottom:8px}
+.ad-hp li:last-child{margin-bottom:0}
+.ad-hp .foot{display:flex;flex-direction:column;gap:8px}
+.ad-hp .ad-btn{font-size:16px;padding:13px 8px}
+.ad-hp .ad-url{font-size:11px;text-align:center}
+
+/* Page layout for the ad gallery */
+.spec{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:16px 40px;align-items:start;padding:40px 0;border-top:1px solid var(--line)}
+.spec:first-of-type{border-top:0;padding-top:8px}
+.spec.wide{grid-template-columns:minmax(0,1fr)}
+.spec-stage{background:#e4e9ec;padding:24px;border-radius:6px;display:flex;justify-content:center;max-width:100%}
+.spec.wide .spec-stage{justify-content:flex-start}
+.spec h3{margin-bottom:10px}
+.spec dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;font-size:1rem}
+.spec dt{font-family:var(--display);font-weight:700;font-size:.9rem;color:var(--rust-dark)}
+.spec dd{margin:0}
+.spec.wide dl{margin-top:8px}
+@media (max-width:900px){
+  .spec{grid-template-columns:minmax(0,1fr)}
+  .spec-stage{padding:16px;justify-content:center}
+  .spec dl{grid-template-columns:1fr;gap:2px}
+  .spec dd{margin-bottom:10px}
+}
